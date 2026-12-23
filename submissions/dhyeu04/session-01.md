@@ -3,7 +3,7 @@
 - **Student:** Đỗ Duy Hiếu
 - **GitHub:** [@dhyeu04](https://github.com/dhyeu04)
 - **Submitted:** 2026-12-23
-- **Topic:** Deep Diving in Cardano (Architecture, Ouroboros Praos, EUTXO, dApp Stack & Roadmap)
+- **Commit:** https://github.com/dhyeu04/Bootcamp_Phase2/commit/53edda2bf8b8688b376a707bcee11855ef4350ba
 
 ---
 

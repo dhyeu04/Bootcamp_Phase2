@@ -3,7 +3,7 @@
 - **Student:** Đỗ Duy Hiếu
 - **GitHub:** [@dhyeu04](https://github.com/dhyeu04)
 - **Submitted:** 2026-12-23
-- **Topic:** Wallet Architecture, Native Tokens (CIP-25 vs CIP-68), Staking & CIP-1694 Governance
+- **Commit:** https://github.com/dhyeu04/Bootcamp_Phase2/commit/72f729ef09866adb17b37cfc80cabd0f862615b0
 
 ---
 

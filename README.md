@@ -8,7 +8,7 @@ Repository lưu trữ devlog, ghi chú học tập và bài nộp thực hành c
 | :---: | --- | :---: | --- |
 | 01 | Deep Diving in Cardano | Hoàn thành | [session-01.md](submissions/dhyeu04/session-01.md) |
 | 02 | Wallet, Token & Governance | Hoàn thành | [session-02.md](submissions/dhyeu04/session-02.md) |
-| 03 | Build dApp (MeshJS) | Chưa bắt đầu | — |
+| 03 | Build dApp (MeshJS) | Hoàn thành | [session-03.md](submissions/dhyeu04/session-03.md) |
 | 04 | Aiken Language Tour | Chưa bắt đầu | — |
 | 05 | Hello World Contract | Chưa bắt đầu | — |
 | 06 | Vesting Contract | Chưa bắt đầu | — |
@@ -24,7 +24,8 @@ Bootcamp_Phase2/
 └── submissions/
     └── dhyeu04/
         ├── session-01.md         # Buổi 01: Deep Diving in Cardano
-        └── session-02.md         # Buổi 02: Wallet, Token & Governance
+        ├── session-02.md         # Buổi 02: Wallet, Token & Governance
+        └── session-03.md         # Buổi 03: Build dApp (MeshJS)
 ```
 
 ## Quy tắc an toàn
